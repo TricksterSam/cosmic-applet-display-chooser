@@ -1,0 +1,13 @@
+[Desktop Entry]
+Name=Display Chooser
+Comment=Configure connected displays
+Type=Application
+Exec=cosmic-display-chooser
+Icon=video-display-symbolic
+Terminal=false
+Categories=COSMIC;
+Keywords=COSMIC;Applet;Display;Monitor;Resolution;
+NoDisplay=true
+X-CosmicApplet=true
+X-CosmicShrinkable=true
+X-HostWaylandDisplay=true

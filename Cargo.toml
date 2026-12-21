@@ -1,0 +1,14 @@
+[package]
+name = "cosmic-display-chooser"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.93"
+
+[dependencies]
+libcosmic = { git = "https://github.com/pop-os/libcosmic", rev = "79908032b81e96af336b7cb8511ecff951e8cf90", default-features = false, features = ["applet"] }
+cosmic-randr = { git = "https://github.com/pop-os/cosmic-randr", rev = "51d8089a5d3c32470a54621ede580e499cd1e93e" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["process", "rt", "sync", "time"] }
+wayland-client = "0.31"
+
