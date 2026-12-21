@@ -7,6 +7,23 @@ modes come from the compositor.
 
 ## Install
 
+### Download for Pop!_OS 26.04
+
+Download the `amd64.deb` package from the
+[latest release](https://github.com/TricksterSam/cosmic-applet-display-chooser/releases/latest),
+then install it from the download directory:
+
+```sh
+sudo apt install ./cosmic-display-chooser_0.1.0_amd64.deb
+```
+
+The package is for 64-bit x86 systems and installs the required runtime
+dependencies. If you previously installed from source using the default
+prefix, run `make uninstall` in the source directory first so the older local
+applet does not override the packaged version.
+
+### Build from source
+
 Install the Rust toolchain and the system development libraries required by
 [libcosmic](https://github.com/pop-os/libcosmic), then run:
 
@@ -14,12 +31,14 @@ Install the Rust toolchain and the system development libraries required by
 make install
 ```
 
-This installs to `~/.local`. Open **Settings > Desktop > Panel > Applets** or
-**Settings > Desktop > Dock > Applets**, and add **Display Chooser**. The applet
-can be added to either or both. If it is not listed, log out and back in.
+This installs to `~/.local`.
 To install elsewhere, pass an absolute prefix, for example
 `make install PREFIX=/usr/local` (with the permissions required for that path).
 Remove it with `make uninstall`, using the same prefix.
+
+After either installation, open **Settings > Desktop > Panel > Applets** or
+**Settings > Desktop > Dock > Applets**, and add **Display Chooser**. The applet
+can be added to either or both. If it is not listed, log out and back in.
 
 ## Use
 
